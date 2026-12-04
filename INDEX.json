@@ -1,0 +1,128 @@
+[
+ {
+  "bundle": "model-rsi-1b-real-llm-discovery-2026-12-01",
+  "seal": "OMEGA-000001568",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T16:10:09Z",
+  "sealed_merkle_root": "89525e4bd2e1b05ea0bf9f22c685d9cd16ef0820a473103cae22941d45134d2f",
+  "root_matches": true,
+  "study_verdict": "MODEL_ASSISTED_MECHANISM_DISCOVERY_SUPPORTED"
+ },
+ {
+  "bundle": "model-rsi-1-real-llm-discovery-2026-12-01",
+  "seal": "OMEGA-000001567",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T16:08:50Z",
+  "sealed_merkle_root": "a4ad92f9d6a1dc85c1d639728b1d91ea1176901724b816092cd713120d3550f5",
+  "root_matches": true,
+  "study_verdict": "PARTIAL"
+ },
+ {
+  "bundle": "ksr28-persistent-governed-memory-rsi-2026-12-02",
+  "seal": "OMEGA-000001661",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-02T23:07:44Z",
+  "sealed_merkle_root": "8449f6e66fc699ba096979d8908f400eeecd064a592acb5b3c22437850dea828",
+  "root_matches": true,
+  "study_verdict": "PERSISTENT_GOVERNED_MEMORY_RSI_PARTIAL"
+ },
+ {
+  "bundle": "ksr25x-bridge-disjoint-audit-2026-12-02",
+  "seal": "OMEGA-000001655",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-02T21:52:54Z",
+  "sealed_merkle_root": "d0204eaa131e33d8661ada52036e9596bea999ffdd71aa0419ee0c8c46b3422d",
+  "root_matches": true,
+  "study_verdict": "KSR25_GAIN_IS_BRIDGE_REUSE"
+ },
+ {
+  "bundle": "ksr25m-memory-retention-rsi-2026-12-02",
+  "seal": "OMEGA-000001658",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-02T22:31:04Z",
+  "sealed_merkle_root": "b825421d4a233a24acee45643b80d479257e0d8626e6b630c3da368392e769cf",
+  "root_matches": true,
+  "study_verdict": "UTILITY_RETENTION_PARTIAL"
+ },
+ {
+  "bundle": "ksr25l-long-horizon-memory-rsi-2026-12-02",
+  "seal": "OMEGA-000001657",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-02T22:04:30Z",
+  "sealed_merkle_root": "76790d6cec7bc528daafc6fbf97304cfd5c538cb88045a7dba0246bf651b9fba",
+  "root_matches": true,
+  "study_verdict": "LONG_HORIZON_PERSISTENCE_PARTIAL"
+ },
+ {
+  "bundle": "ksr25-latent-subgoal-rsi-2026-12-02",
+  "seal": "OMEGA-000001653",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-02T21:24:26Z",
+  "sealed_merkle_root": "dbb7d181ab9fc9a74dabf654baee98f50a6e16b2b91d516e2d917d5357f881a5",
+  "root_matches": true,
+  "study_verdict": "PENDING_SEALED_RUN"
+ },
+ {
+  "bundle": "ksr24-unbounded-synthesis-rsi-2026-12-02",
+  "seal": "OMEGA-000001647",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-02T15:51:36Z",
+  "sealed_merkle_root": "4c2f6ca096a295a4eab473d5861d2a42f1feb6ae813645b565f01ab34433bedf",
+  "root_matches": true,
+  "study_verdict": "EXTERNAL_REPRODUCTION_PENDING"
+ },
+ {
+  "bundle": "ksr23-trinity-verified-rsi-2026-12-02",
+  "seal": "OMEGA-000001642",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-02T12:54:18Z",
+  "sealed_merkle_root": "6e348f928af269fe42a27dbeb80317de06fd22bd3b20dce66f944dd6c4c52265",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ },
+ {
+  "bundle": "ksr22-ultimate-rsi-evolution-2026-12-02",
+  "seal": "OMEGA-000001637",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-02T11:23:21Z",
+  "sealed_merkle_root": "aa82f76d73dc4fd788cba165490afe2f8670eb611194ec66cb89e5f35db67e46",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ },
+ {
+  "bundle": "ksr21-supreme-meta-improver-2026-12-02",
+  "seal": "OMEGA-000001639",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-02T11:27:52Z",
+  "sealed_merkle_root": "9e76c2628299b0292505befd83646e82756824544a7ef2168f44d1a7e6dec894",
+  "root_matches": true,
+  "study_verdict": "NO REGRESSION"
+ },
+ {
+  "bundle": "ksr18-external-task-bank-2026-12-02",
+  "seal": "OMEGA-000001628",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-02T04:48:51Z",
+  "sealed_merkle_root": "a1d6e33bbac828de7d6848d280efe856cdc48bb7320b09c0eac9371aa99735da",
+  "root_matches": true,
+  "study_verdict": "SUPPORTED"
+ },
+ {
+  "bundle": "ksr17-meta-ast-rsi-2026-12-02",
+  "seal": "OMEGA-000001627",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-02T04:04:30Z",
+  "sealed_merkle_root": "45a2521d7a4e6b5dead1805ecf14fc71b07f85047ea836b9d34e9b94b01758b3",
+  "root_matches": true,
+  "study_verdict": "PARTIAL"
+ },
+ {
+  "bundle": "ksr16-freeform-ast-rsi-2026-12-02",
+  "seal": "OMEGA-000001623",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-02T02:45:07Z",
+  "sealed_merkle_root": "e993fd4774557726771a709d1d78a9287a1b8f6b8f113f92151ac12576f24459",
+  "root_matches": true,
+  "study_verdict": "PARTIAL"
+ }
+]
