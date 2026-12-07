@@ -1,0 +1,190 @@
+{
+ "note": "Run by the vendor in a sandbox without network or private files. Not an independent run.",
+ "summary": {
+  "kit": "2.1.0",
+  "mode": "full",
+  "bundles": 14,
+  "PASS": 12,
+  "PARTIAL": 0,
+  "UNSUPPORTED": 0,
+  "BLOCKED": 2,
+  "FAIL": 0,
+  "verifiers_run_ok": 12,
+  "ledger": "verified",
+  "python": "3.14.4"
+ },
+ "results": [
+  {
+   "bundle": "ksr16-freeform-ast-rsi-2026-12-02",
+   "seal": "OMEGA-000001626",
+   "listing": "MANIFEST.json",
+   "files_verified": 19,
+   "verifier": "verify_ksr16_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.22
+  },
+  {
+   "bundle": "ksr17-meta-ast-rsi-2026-12-02",
+   "seal": "OMEGA-000001627",
+   "listing": "MANIFEST.json",
+   "files_verified": 19,
+   "verifier": "verify_ksr17_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.27
+  },
+  {
+   "bundle": "ksr18-external-task-bank-2026-12-02",
+   "seal": "OMEGA-000001628",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_ksr18_offline.py",
+   "tail": "KSR18_VERIFY PASS 10/10",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.17
+  },
+  {
+   "bundle": "ksr21-supreme-meta-improver-2026-12-02",
+   "seal": "OMEGA-000001639",
+   "listing": "MANIFEST.json",
+   "files_verified": 25,
+   "verifier": "verify_ksr21_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.63
+  },
+  {
+   "bundle": "ksr22-ultimate-rsi-evolution-2026-12-02",
+   "seal": "OMEGA-000001637",
+   "listing": "MANIFEST.json",
+   "files_verified": 28,
+   "verifier": "verify_ksr22_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.34
+  },
+  {
+   "bundle": "ksr23-trinity-verified-rsi-2026-12-02",
+   "seal": "OMEGA-000001642",
+   "listing": "MANIFEST.json",
+   "files_verified": 20,
+   "verifier": "verify_ksr23_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.19
+  },
+  {
+   "bundle": "ksr24-unbounded-synthesis-rsi-2026-12-02",
+   "seal": "OMEGA-000001647",
+   "listing": "MANIFEST.json",
+   "files_verified": 13,
+   "verifier": "verify_ksr24_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.19
+  },
+  {
+   "bundle": "ksr25-latent-subgoal-rsi-2026-12-02",
+   "seal": "OMEGA-000001653",
+   "listing": "MANIFEST.json",
+   "files_verified": 7,
+   "verifier": "verify_ksr25_offline.py",
+   "tail": "89/89 checks pass",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.16
+  },
+  {
+   "bundle": "ksr25l-long-horizon-memory-rsi-2026-12-02",
+   "seal": "OMEGA-000001657",
+   "listing": "MANIFEST.json",
+   "files_verified": 9,
+   "verifier": "verify_ksr25l_offline.py",
+   "tail": "ModuleNotFoundError: No module named 'scipy'",
+   "verifier_state": "blocked",
+   "state": "BLOCKED",
+   "reasons": [
+    "python_package_missing:scipy"
+   ],
+   "seconds": 0.42
+  },
+  {
+   "bundle": "ksr25m-memory-retention-rsi-2026-12-02",
+   "seal": "OMEGA-000001658",
+   "listing": "MANIFEST.json",
+   "files_verified": 9,
+   "verifier": "verify_ksr25m_offline.py",
+   "tail": "ModuleNotFoundError: No module named 'scipy'",
+   "verifier_state": "blocked",
+   "state": "BLOCKED",
+   "reasons": [
+    "python_package_missing:scipy"
+   ],
+   "seconds": 0.33
+  },
+  {
+   "bundle": "ksr25x-bridge-disjoint-audit-2026-12-02",
+   "seal": "OMEGA-000001655",
+   "listing": "MANIFEST.json",
+   "files_verified": 7,
+   "verifier": "verify_ksr25x_offline.py",
+   "tail": "54/54 checks pass",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.15
+  },
+  {
+   "bundle": "ksr28-persistent-governed-memory-rsi-2026-12-02",
+   "seal": "OMEGA-000001661",
+   "listing": "MANIFEST.json",
+   "files_verified": 10,
+   "verifier": "verify_ksr28_offline.py",
+   "tail": "89/89 checks pass",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 5.98
+  },
+  {
+   "bundle": "model-rsi-1-real-llm-discovery-2026-12-01",
+   "seal": "OMEGA-000001567",
+   "listing": "MANIFEST.json",
+   "files_verified": 9,
+   "verifier": "verify_model_rsi_1_offline.py",
+   "tail": "19/19 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.13
+  },
+  {
+   "bundle": "model-rsi-1b-real-llm-discovery-2026-12-01",
+   "seal": "OMEGA-000001568",
+   "listing": "MANIFEST.json",
+   "files_verified": 9,
+   "verifier": "verify_model_rsi_1b_offline.py",
+   "tail": "19/19 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.08
+  }
+ ]
+}

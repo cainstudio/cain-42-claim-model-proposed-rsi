@@ -19,11 +19,21 @@ Read [CLAIM.md](CLAIM.md) for the support/contradiction split, then [INDEX.md](I
 
 ```bash
 git clone --depth 1 https://github.com/cainstudio/cain-42-claim-model-proposed-rsi && cd cain-42-claim-model-proposed-rsi
-pip install cryptography
-python3 verify_all.py          # hashes + Merkle roots + fast verifiers + a random sample
-python3 verify_all.py --full   # every bundle verifier
+python3 -m venv v && v/bin/pip install -r requirements-audit.txt
+v/bin/python verify_all.py --full        # run every bundle's verifier (can take several minutes)
+v/bin/python verify_all.py               # quick: integrity checks; a skipped verifier shows as PARTIAL, not PASS
 ```
 
-The verifier imports no CAIN code and never modifies the repository. External reviewer attestations: **0**.
+For each bundle, `verify_all.py` checks the OMEGA seal's Ed25519 signature, recomputes the Merkle root inside that seal, hashes every file, compares all names and bytes with a signed content ledger, and runs the bundle's own verifier on a clean copy. Exit code 0 means every bundle passed; 1 means a check failed; 2 means something was not checked.
 
-**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL**
+**Our own full run: 12 of 14 PASS, 0 FAIL, 0 PARTIAL, 0 UNSUPPORTED, 2 BLOCKED** (`REFERENCE_RESULTS.json`).
+
+| Not a PASS | State | Why |
+|---|---|---|
+| `ksr25l-long-horizon-memory-rsi-2026-12-02` | BLOCKED | python_package_missing:scipy |
+| `ksr25m-memory-retention-rsi-2026-12-02` | BLOCKED | python_package_missing:scipy |
+
+PASS means the published records are intact and internally consistent. It does not re-run the experiments and is not a third-party review: the seals, ledger, verifiers and this script all come from CAIN-42.
+
+**Correction, 2026-12-07:** kit 1 counted skipped verifiers as passes, did not check seal signatures and did not fail on a root mismatch. Kit 2 fixes this. The earlier results are superseded.
+
